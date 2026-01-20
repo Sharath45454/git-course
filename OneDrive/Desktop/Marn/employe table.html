@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Employee Management</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+}
+table{
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+}
+th, td{
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+th{
+    background-color: #1976d2;
+    color: white;
+}
+tr:hover{
+    background-color: #f1f1f1;
+}
+.action-btn{
+    padding: 6px 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+.edit{
+    background-color: green;
+}
+.delete{
+    background-color: red;
+}
+</style>
+</head>
+
+<body>
+
+<h2 style="text-align:center;">Employee Management System</h2>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Email</th>
+        <th>Salary</th>
+        <th>Action</th>
+    </tr>
+
+    <tr>
+        <td>101</td>
+        <td>Ravi Kumar</td>
+        <td>Development</td>
+        <td>ravi@gmail.com</td>
+        <td>₹45,000</td>
+        <td>
+            <button class="action-btn edit">Edit</button>
+            <button class="action-btn delete">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>102</td>
+        <td>Anita Sharma</td>
+        <td>HR</td>
+        <td>anita@gmail.com</td>
+        <td>₹40,000</td>
+        <td>
+            <button class="action-btn edit">Edit</button>
+            <button class="action-btn delete">Delete</button>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

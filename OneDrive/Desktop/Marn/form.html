@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(https://in.pinterest.com/mounikanaaga/agriculture-pictures/);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-color:green;
+
+            
+        }
+        .form_box{
+            width: 400px;
+            margin: 30px auto;
+            background: #ffff;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: aqua;
+        
+        }
+        label{
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        input,select,textarea{
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 15px;
+        }
+        .inline{
+            width: auto;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="form_box">
+        <form action="">
+        <label >Full Name</label>
+        <input type="text" placeholder="Enter Your Name" required>
+        <label >Email</label>
+        <input type="email" placeholder="Enetr your Email">
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter your number">
+
+        <label>creat a posword</label>
+        <input type="password"  required>
+
+        <label >Date of Birth</label>
+        <input type="date" required>
+
+        <label for="Gender">Gender</label>
+        <input class="inline" type="radio" name="gender" required>Male
+        <input class="inline" type="radio" name="gender" required>female
+
+        <label >Eduction</label>
+        <select >
+            <option >---select---</option>
+            <option>BE in Ai and Ml</option>
+            <option >BE in Cs</option>
+            <option>BE in EC</option>
+            <option>BE in EEE</option>
+        </select>
+        <label >Skills</label>
+        <input class="inline" type="checkbox">HTML
+        <input class="inline" type="checkbox">css
+        <input class="inline" type="checkbox">java script
+        <input class="inline" type="checkbox">ManoDB
+        <input class="inline" type="checkbox">NOde js
+
+        <label >File Uplod</label>
+        <input type="file" readonly>
+
+
+
+        <label Exprence></label>
+        <input type="range" min="0" max="10">
+
+        <label >Address</label>
+        <textarea rows="4" cols="8"></textarea>
+        <input type="hidden" value="job_Application">
+
+        <input type="submit" value="rigister">
+        </form>
+
+
+    </div>
+</body>
+</html>
